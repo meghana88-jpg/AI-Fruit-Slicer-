@@ -1,0 +1,80 @@
+# 🍉 AI Fruit Slicer – Hand Gesture Game
+
+An AI-powered fruit slicing game controlled using real-time hand gestures through a webcam.
+
+## 🎮 About the Project
+
+AI Fruit Slicer is a computer vision game where players slice fruits by moving their index finger in front of a webcam. The game detects hand landmarks and uses the fingertip position to create a slicing effect.
+
+## ✨ Features
+
+- Real-time hand tracking using MediaPipe
+- Webcam-based gesture controls
+- Fruit slicing mechanics
+- Score system
+- Bombs and lives
+- Particle effects
+- Game menu and restart system
+- Webcam preview
+
+## 🛠️ Technologies Used
+
+- Python
+- OpenCV
+- MediaPipe
+- Pygame
+
+## 🚀 How to Run
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/AI-Fruit-Slicer.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd AI-Fruit-Slicer
+   ```
+
+3. Create a virtual environment:
+
+   ```bash
+   python -m venv .venv
+   ```
+
+4. Activate it on Windows:
+
+   ```bash
+   .venv\Scripts\activate
+   ```
+
+5. Install dependencies:
+
+   ```bash
+   pip install opencv-python mediapipe pygame
+   ```
+
+6. Make sure `hand_landmarker.task` is present in the project folder.
+
+7. Run the game:
+
+   ```bash
+   python main.py
+   ```
+
+## 🎯 Controls
+
+- Move your index finger to slice fruits
+- Press SPACE to start
+- Press R to restart after game over
+- Press ESC to exit
+
+## 👩‍💻 Developer
+
+Created as a Python computer vision project to explore AI-powered gesture interaction and game development.
+
+---
+
+⭐ If you like this project, feel free to star the repository!
